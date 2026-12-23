@@ -75,7 +75,7 @@
     "prettier": "^3.8.0",
     "sass": "^1.69.5",
     "start-server-and-test": "^3.0.13",
-    "vite": "^8.3.5",
+    "vite": "^8.3.8",
     "vite-plugin-static-copy": "^4.1.1",
     "vitest": "^5.0.5",
     "vue-eslint-parser": "^10.4.1"
